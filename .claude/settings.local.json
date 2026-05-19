@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/20-skills/open-design/**)",
+      "Bash(Select-Object Name)",
+      "Edit(/.claude/skills/design/**)",
+      "PowerShell(New-Item -ItemType File -Path \"D:\\\\20-skills\\\\open-design-cc\\\\output\\\\.gitkeep\" -Force)",
+      "PowerShell(Get-ChildItem \"D:\\\\20-skills\\\\open-design-cc\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\(\"D:\\\\20-skills\\\\open-design-cc\\\\\", \"\"\\) })"
+    ],
+    "additionalDirectories": [
+      "D:\\20-skills\\open-design-cc\\.claude",
+      "D:\\20-skills\\open-design-cc\\.claude\\skills"
+    ]
+  }
+}
